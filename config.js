@@ -20,7 +20,7 @@ window.BIRTHDAY_CONFIG = {
   // Background song (uses your Slowed+Reverb MP3 from assets/songs/)
   music: {
     title: "Perfect — Ed Sheeran",
-    audioSrc: "assets/songs/Ed Sheeran - Perfect (Slowed+Reverb) - XOHM.mp3",
+    audioSrc: "assets/songs/Ed Sheeran - Perfect (Slowed%2BReverb) - XOHM.mp3",
     reverbEnabled: false,
     slowedRate: 1.0,
     autoPlayOnOpen: true,
