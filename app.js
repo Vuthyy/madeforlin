@@ -970,8 +970,7 @@
   function initFullscreen() {
     const introBtn = $("intro-fullscreen-btn");
     const introLabel = $("intro-fullscreen-label");
-    const navBtn = $("nav-fullscreen-btn");
-    if (!introBtn && !navBtn) return;
+    if (!introBtn) return;
 
     const expandPath = "M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7";
     const compressPath = "M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7";
@@ -984,23 +983,12 @@
       const isFull = Boolean(getFullscreenEl());
       const pathData = isFull ? compressPath : expandPath;
 
-      if (introBtn) {
-        introBtn.classList.toggle("is-fullscreen", isFull);
-        introBtn.setAttribute("aria-pressed", String(isFull));
-        introBtn.title = isFull ? "Exit full screen" : "View website in full screen";
-        const path = introBtn.querySelector(".fs-icon path");
-        if (path) path.setAttribute("d", pathData);
-      }
-      if (introLabel) {
-        introLabel.textContent = isFull ? "Exit Full Screen" : "Full Screen";
-      }
-      if (navBtn) {
-        navBtn.classList.toggle("is-fullscreen", isFull);
-        navBtn.setAttribute("aria-pressed", String(isFull));
-        navBtn.title = isFull ? "Exit Full Screen" : "Full Screen";
-        const path = navBtn.querySelector(".fs-icon path");
-        if (path) path.setAttribute("d", pathData);
-      }
+      introBtn.classList.toggle("is-fullscreen", isFull);
+      introBtn.setAttribute("aria-pressed", String(isFull));
+      introBtn.title = isFull ? "Exit full screen" : "View website in full screen";
+      const path = introBtn.querySelector(".fs-icon path");
+      if (path) path.setAttribute("d", pathData);
+      introLabel.textContent = isFull ? "Exit Full Screen" : "Full Screen";
     }
 
     function toggleFullscreen() {
@@ -1019,8 +1007,7 @@
       }
     }
 
-    if (introBtn) introBtn.addEventListener("click", toggleFullscreen);
-    if (navBtn) navBtn.addEventListener("click", toggleFullscreen);
+    introBtn.addEventListener("click", toggleFullscreen);
 
     document.addEventListener("fullscreenchange", syncFullscreenUI);
     document.addEventListener("webkitfullscreenchange", syncFullscreenUI);

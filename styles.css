@@ -509,27 +509,6 @@ body {
   cursor: pointer;
 }
 
-.nav-fullscreen-btn {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  border: 1px solid var(--border);
-  background: #fff;
-  color: var(--ink);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.nav-fullscreen-btn:hover,
-.nav-fullscreen-btn.is-fullscreen {
-  background: var(--accent-soft);
-  border-color: rgba(200, 100, 108, 0.45);
-  color: var(--accent-deep);
-}
-
 .mobile-menu-btn span {
   width: 15px;
   height: 1.8px;
@@ -1701,6 +1680,14 @@ body {
    Responsive
    ========================================================================== */
 @media (max-width: 940px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
   .hero-grid,
   .notes-grid,
   .theater-layout {
@@ -1717,14 +1704,6 @@ body {
 }
 
 @media (max-width: 720px) {
-  .nav-links {
-    display: none;
-  }
-
-  .mobile-menu-btn {
-    display: inline-flex;
-  }
-
   .section {
     padding: 3.8rem 0;
   }
@@ -1748,6 +1727,41 @@ body {
   }
   .lightbox-nav.next {
     right: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 0.6rem;
+  }
+
+  .navbar-inner {
+    gap: 0.5rem;
+    padding: 0.55rem 0.65rem;
+    border-radius: 20px;
+  }
+
+  .brand {
+    font-size: 1.15rem;
+  }
+
+  .nav-actions {
+    flex-shrink: 0;
+    gap: 0.35rem;
+  }
+
+  .music-pill {
+    max-width: 110px;
+    gap: 0.35rem;
+    padding: 0.45rem 0.6rem;
+  }
+
+  .music-label {
+    max-width: 6ch;
+  }
+
+  .mobile-menu-btn {
+    flex: 0 0 38px;
   }
 }
 
