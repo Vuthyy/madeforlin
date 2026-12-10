@@ -122,7 +122,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p8",
-      src: "assets/photos/IMG_2645.JPG",
+      src: "assets/photos/IMG_2645.jpg",
       title: "Moment #08",
       caption: "Captured together.",
       date: "Memory",
@@ -132,7 +132,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p9",
-      src: "assets/photos/IMG_2661.JPG",
+      src: "assets/photos/IMG_2661.jpg",
       title: "Moment #09",
       caption: "Captured together.",
       date: "Memory",
@@ -142,7 +142,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p10",
-      src: "assets/photos/IMG_2680.JPG",
+      src: "assets/photos/IMG_2680.jpg",
       title: "Moment #10",
       caption: "Captured together.",
       date: "Memory",
@@ -152,7 +152,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p11",
-      src: "assets/photos/IMG_2699.JPG",
+      src: "assets/photos/IMG_2699.jpg",
       title: "Moment #11",
       caption: "Captured together.",
       date: "Memory",
@@ -162,7 +162,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p12",
-      src: "assets/photos/IMG_2702.JPG",
+      src: "assets/photos/IMG_2702.jpg",
       title: "Moment #12",
       caption: "Captured together.",
       date: "Memory",
@@ -172,7 +172,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p13",
-      src: "assets/photos/IMG_2744.JPG",
+      src: "assets/photos/IMG_2744.jpg",
       title: "Moment #13",
       caption: "Captured together.",
       date: "Memory",
@@ -182,7 +182,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p14",
-      src: "assets/photos/IMG_2746.JPG",
+      src: "assets/photos/IMG_2746.jpg",
       title: "Moment #14",
       caption: "Captured together.",
       date: "Memory",
@@ -192,7 +192,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p15",
-      src: "assets/photos/IMG_3082.JPG",
+      src: "assets/photos/IMG_3082.jpg",
       title: "Moment #15",
       caption: "Captured together.",
       date: "Memory",
@@ -202,7 +202,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p16",
-      src: "assets/photos/IMG_3084.JPG",
+      src: "assets/photos/IMG_3084.jpg",
       title: "Moment #16",
       caption: "Captured together.",
       date: "Memory",
@@ -212,7 +212,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p17",
-      src: "assets/photos/IMG_3165.JPG",
+      src: "assets/photos/IMG_3165.jpg",
       title: "Moment #17",
       caption: "Captured together.",
       date: "Memory",
@@ -222,7 +222,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p18",
-      src: "assets/photos/IMG_3169.JPG",
+      src: "assets/photos/IMG_3169.jpg",
       title: "Moment #18",
       caption: "Captured together.",
       date: "Memory",
@@ -232,7 +232,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p19",
-      src: "assets/photos/IMG_3172.JPG",
+      src: "assets/photos/IMG_3172.jpg",
       title: "Moment #19",
       caption: "Captured together.",
       date: "Memory",
@@ -242,7 +242,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p20",
-      src: "assets/photos/IMG_3199.JPG",
+      src: "assets/photos/IMG_3199.jpg",
       title: "Moment #20",
       caption: "Captured together.",
       date: "Memory",
@@ -252,7 +252,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p21",
-      src: "assets/photos/IMG_3201.JPG",
+      src: "assets/photos/IMG_3201.jpg",
       title: "Moment #21",
       caption: "Captured together.",
       date: "Memory",
@@ -262,7 +262,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p22",
-      src: "assets/photos/IMG_3298.JPG",
+      src: "assets/photos/IMG_3298.jpg",
       title: "Moment #22",
       caption: "Captured together.",
       date: "Memory",
@@ -272,7 +272,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p23",
-      src: "assets/photos/IMG_3451.JPG",
+      src: "assets/photos/IMG_3451.jpg",
       title: "Moment #23",
       caption: "Captured together.",
       date: "Memory",
@@ -282,7 +282,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p24",
-      src: "assets/photos/IMG_3531.JPG",
+      src: "assets/photos/IMG_3531.jpg",
       title: "Moment #24",
       caption: "Captured together.",
       date: "Memory",
@@ -292,7 +292,7 @@ window.BIRTHDAY_CONFIG = {
     },
     {
       id: "p25",
-      src: "assets/photos/IMG_3539.JPG",
+      src: "assets/photos/IMG_3539.jpg",
       title: "Moment #25",
       caption: "Captured together.",
       date: "Memory",
